@@ -1,0 +1,4 @@
+# Interface: tkinter (vem com o Python). Extras:
+pillow>=10        # ícone da bandeja e capturas dos testes
+pystray>=0.19     # ícone perto do relógio / na bandeja
+pynput>=1.7; sys_platform == "linux"   # atalho global Ctrl+Alt+T no Linux (X11)

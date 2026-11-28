@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Sentinela
+GenericName=Assistente pessoal de tarefas
+Comment=Assistente pessoal de tarefas: lembretes, rotinas, planos e check-ins
+Exec=Sentinela
+Icon=sentinela
+Terminal=false
+Categories=Office;ProjectManagement;Utility;
+Keywords=tarefas;lembretes;rotina;produtividade;todo;
+StartupWMClass=Sentinela
