@@ -84,7 +84,7 @@ class Coluna:
         caixa.pack(fill="x", padx=12, pady=(10, 4))
         tk.Label(caixa, text="+", font=(F, 13), fg=cor, bg=ENTRADA).pack(side="left", padx=(8, 0))
         self.entrada = tk.Entry(caixa, font=(F, 11), bg=ENTRADA, fg=TEXTO, relief="flat",
-                                insertbackground=TEXTO, borderwidth=0)
+                                insertbackground=TEXTO, borderwidth=0, highlightthickness=0)
         self.entrada.pack(side="left", fill="x", expand=True, padx=(6, 8), ipady=7)
         self.dica = dica
         self._placeholder = False
@@ -401,7 +401,8 @@ class EditarRotina(Dialogo):
         self.v_dia = tk.StringVar(value=str(rep.get("dia", date.today().day)))
         tk.Spinbox(self.f_mes, from_=1, to=31, width=4, textvariable=self.v_dia, font=F_TXT,
                    bg=ENTRADA, fg=TEXTO, buttonbackground=CARD, relief="flat",
-                   insertbackground=TEXTO).pack(side="left", padx=6)
+                   insertbackground=TEXTO, highlightthickness=1, highlightbackground=LINHA,
+                   highlightcolor=COR["rotinas"]).pack(side="left", padx=6)
         tk.Label(self.f_mes, text="de cada mês", font=F_TXT, fg=TEXTO, bg=COL_BG).pack(side="left")
         self.e_hora = self.campo("HORÁRIO DO LEMBRETE", r.get("hora", ""),
                                  "ex.: 07:00 — vazio = sem lembrete", largura=10)
