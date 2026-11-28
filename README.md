@@ -50,7 +50,11 @@ Na página da [última versão](https://github.com/Mecanomaniac/sentinela/releas
 
 ### Windows × Linux
 
-As duas versões são o **mesmo código** e têm as mesmas telas. O que muda é só a integração com o sistema:
+As duas versões são o **mesmo código** e têm as mesmas telas.
+
+<p align="center"><img src="docs/captura-linux.png" alt="Sentinela rodando no Linux" width="760"><br><sub>O Sentinela no Linux</sub></p>
+
+Diferenças de integração com o sistema:
 
 | | Windows | Linux |
 |---|---|---|
