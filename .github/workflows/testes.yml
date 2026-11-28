@@ -23,8 +23,22 @@ jobs:
       - name: Testes de lógica
         run: python -m unittest discover -s tests -v
       - name: Teste da interface (Windows)
+        shell: bash
         if: runner.os == 'Windows'
-        run: python tests/fumaca_ui.py
+        run: |
+          mkdir -p capturas
+          python tests/fumaca_ui.py capturas/principal.png
+          python tests/fumaca_tour.py capturas
       - name: Teste da interface (Linux)
         if: runner.os == 'Linux'
-        run: xvfb-run -a python tests/fumaca_ui.py
+        run: |
+          mkdir -p capturas
+          xvfb-run -a -s "-screen 0 1920x1080x24" python tests/fumaca_ui.py capturas/principal.png
+          xvfb-run -a -s "-screen 0 1920x1080x24" python tests/fumaca_tour.py capturas
+      - name: Guardar capturas de tela
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: capturas-${{ runner.os }}
+          path: capturas/
+          if-no-files-found: ignore

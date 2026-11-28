@@ -73,7 +73,7 @@ python app.py
 
 Gerar o executável: `build.bat` (Windows) ou `./build.sh` (Linux) → pasta `dist/`.
 
-Testes: `python -m unittest discover -s tests` · interface: `python tests/fumaca_ui.py` · bandeja e atalho (Windows): `python tests/fumaca_bandeja.py`.
+Testes: `python -m unittest discover -s tests` · interface: `python tests/fumaca_ui.py` e `python tests/fumaca_tour.py` · bandeja e atalho (Windows): `python tests/fumaca_bandeja.py`.
 
 ## Como usar
 
