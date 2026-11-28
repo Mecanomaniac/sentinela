@@ -41,4 +41,4 @@ jobs:
       - uses: softprops/action-gh-release@v2
         with:
           files: ${{ matrix.arquivo }}
-          body_path: docs/notas-v1.0.0.md
+          body_path: docs/notas-${{ github.ref_name }}.md  # crie docs/notas-vX.Y.Z.md antes da tag
